@@ -1,0 +1,14 @@
+[01:51:00.755] [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+[01:51:05.018] [main] INFO  testCases.TC002_LoginTest - ****Starting TC002_LoginTest *****
+[01:51:07.165] [main] INFO  testCases.TC002_LoginTest - ****Finished TC002_LoginTest *****
+[01:52:09.816] [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Mashi\Aus Life\My studies\CucumberLearning\OpencartV1.0\master.xml
+
+[01:52:12.828] [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+[01:52:13.465] [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on MyAccount link ...
+[01:52:14.047] [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register link ...
+[01:52:14.051] [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details ...
+[01:52:16.083] [main] INFO  testCases.TC001_AccountRegistrationTest - Validation expected Message ...
+[01:52:16.138] [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+[01:52:18.689] [main] INFO  testCases.TC002_LoginTest - ****Starting TC002_LoginTest *****
+[01:52:21.213] [main] INFO  testCases.TC002_LoginTest - ****Finished TC002_LoginTest *****
